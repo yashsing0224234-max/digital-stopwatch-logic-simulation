@@ -1,31 +1,27 @@
-# Digital Stopwatch Logic Simulation (Core Java & OOP)
+# Digital Stopwatch (Core Java & OOP)
 
-A console-based digital stopwatch simulation built with **Core Java** and **Object-Oriented Programming**.
+A console stopwatch written in Core Java to practise classes, encapsulation and state management.
 
-The project focuses on clean state management and stopwatch behavior such as start, pause, resume, reset, and elapsed-time tracking.
+## Features
 
-## features
+- Start the stopwatch
+- Stop/pause while keeping the elapsed time
+- Resume from the saved elapsed time
+- Reset to zero
+- Read elapsed time in milliseconds, including while running
 
-- start stopwatch
-- pause / stop while preserving elapsed time
-- resume from the previous elapsed time
-- reset elapsed time to zero
-- display elapsed time in milliseconds
+Time is measured with `System.currentTimeMillis()`.
 
-## concepts used
+## Files
 
-- classes and objects
-- encapsulation
-- method-based state transitions
-- internal state management
-- `System.currentTimeMillis()`
+- `Main.java`: Java source (`Stopwatch` class and `Main` with a demo run)
+- `Yash_Kumar_Singh_Project_Report_Digital_Stopwatch.pdfAbstract.pdf`: project report
 
-## how to run
+## Run
 
-1. clone the repository
-2. open it in IntelliJ IDEA, Eclipse, or VS Code
-3. run the Java class containing the `main` method
+```sh
+javac Main.java
+java Main
+```
 
-## author
-
-**Yash Kumar Singh**
+The demo starts the stopwatch, waits 2.5 seconds, stops, resumes for 1.5 seconds, stops again, then resets.
